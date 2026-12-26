@@ -14,7 +14,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(
     options: const FirebaseOptions(
-      apiKey: 'AIzaSyBv-LqlWTCygayiKOE0qfkwpIFO_WRX7S0',
+      apiKey: const String.fromEnvironment('FIREBASE_API_KEY'),
       appId: '1:340361999700:android:5a8f5608669437671404c1',
       messagingSenderId: '340361999700',
       projectId: 'esp32-health-patch',
